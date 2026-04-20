@@ -1,0 +1,5 @@
+@EndUserText.label: 'ui for service'
+define service ZRMD_SALES_UI {
+  expose ZRMD_SALES_C;
+  expose ZRMD_SALES_OC;
+}
